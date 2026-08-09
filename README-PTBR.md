@@ -1,5 +1,7 @@
 # barq-app-validation-materials
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21858134.svg)](https://doi.org/10.5281/zenodo.21858134)
+
 Materiais de validação da acurácia do cálculo do IGRQ (Índice Geral de Risco de Quedas) utilizado no BARQ App, referentes ao estudo *"Validation of the Reproducibility and Equivalence of the BARQ Mobile Application for Assessing Fall Risk in Older Adults"*.
 
 Este repositório **não contém o código-fonte completo do aplicativo BARQ**, que é mantido em repositório privado por se tratar de produto proprietário. Aqui estão disponibilizados apenas os materiais relacionados à validação estatística/técnica reportada no artigo, para fins de transparência e reprodutibilidade científica.
